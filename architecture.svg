@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 510" width="680">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="#9CA3AF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <style>
+    text { font-family: ui-sans-serif, system-ui, -apple-system, sans-serif; }
+    .label-main { font-size: 13px; font-weight: 600; fill: #111827; }
+    .label-sub  { font-size: 11px; font-weight: 400; fill: #6B7280; }
+    .annot      { font-size: 11px; font-weight: 400; fill: #9CA3AF; }
+    .section-label { font-size: 11px; font-weight: 600; letter-spacing: 0.06em; }
+  </style>
+
+  <!-- Input -->
+  <rect x="190" y="440" width="230" height="38" rx="8" fill="#DBEAFE" stroke="#93C5FD" stroke-width="1"/>
+  <text class="label-main" x="305" y="459" text-anchor="middle" dominant-baseline="central" fill="#1E40AF">Input text</text>
+  <text class="label-sub"  x="305" y="473" text-anchor="middle" dominant-baseline="central">[CLS] + subword tokens</text>
+
+  <line x1="305" y1="438" x2="305" y2="424" stroke="#9CA3AF" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Embeddings — frozen -->
+  <rect x="190" y="390" width="230" height="32" rx="5" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1"/>
+  <text class="label-main" x="305" y="406" text-anchor="middle" dominant-baseline="central" fill="#374151">Embeddings</text>
+
+  <!-- Layer 0 frozen -->
+  <rect x="190" y="354" width="230" height="32" rx="5" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1"/>
+  <text class="label-main" x="305" y="370" text-anchor="middle" dominant-baseline="central" fill="#374151">Layer 0</text>
+
+  <!-- Layer 1 frozen -->
+  <rect x="190" y="318" width="230" height="32" rx="5" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1"/>
+  <text class="label-main" x="305" y="334" text-anchor="middle" dominant-baseline="central" fill="#374151">Layer 1</text>
+
+  <!-- Layer 2 frozen -->
+  <rect x="190" y="282" width="230" height="32" rx="5" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1"/>
+  <text class="label-main" x="305" y="298" text-anchor="middle" dominant-baseline="central" fill="#374151">Layer 2</text>
+
+  <!-- Frozen bracket -->
+  <line x1="178" y1="282" x2="178" y2="422" stroke="#9CA3AF" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="178" y1="282" x2="188" y2="282" stroke="#9CA3AF" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="178" y1="422" x2="188" y2="422" stroke="#9CA3AF" stroke-width="1.5" stroke-linecap="round"/>
+  <text class="section-label" x="162" y="352" text-anchor="end" fill="#6B7280">FROZEN</text>
+  <text class="annot"         x="162" y="366" text-anchor="end">LR: 0</text>
+
+  <!-- Frozen boundary dashed line -->
+  <line x1="186" y1="274" x2="428" y2="274" stroke="#D1D5DB" stroke-width="1" stroke-dasharray="5 4"/>
+  <text class="annot" x="430" y="274" dominant-baseline="central" fill="#D1D5DB">boundary</text>
+
+  <line x1="305" y1="280" x2="305" y2="266" stroke="#9CA3AF" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Layer 3 trainable -->
+  <rect x="190" y="232" width="230" height="32" rx="5" fill="#EDE9FE" stroke="#C4B5FD" stroke-width="1"/>
+  <text class="label-main" x="305" y="248" text-anchor="middle" dominant-baseline="central" fill="#5B21B6">Layer 3</text>
+
+  <!-- Layer 4 trainable -->
+  <rect x="190" y="196" width="230" height="32" rx="5" fill="#EDE9FE" stroke="#C4B5FD" stroke-width="1"/>
+  <text class="label-main" x="305" y="212" text-anchor="middle" dominant-baseline="central" fill="#5B21B6">Layer 4</text>
+
+  <!-- Layer 5 trainable -->
+  <rect x="190" y="160" width="230" height="32" rx="5" fill="#EDE9FE" stroke="#C4B5FD" stroke-width="1"/>
+  <text class="label-main" x="305" y="176" text-anchor="middle" dominant-baseline="central" fill="#5B21B6">Layer 5</text>
+
+  <!-- Trainable bracket -->
+  <line x1="178" y1="160" x2="178" y2="264" stroke="#A78BFA" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="178" y1="160" x2="188" y2="160" stroke="#A78BFA" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="178" y1="264" x2="188" y2="264" stroke="#A78BFA" stroke-width="1.5" stroke-linecap="round"/>
+  <text class="section-label" x="162" y="208" text-anchor="end" fill="#7C3AED">TRAINABLE</text>
+  <text class="annot"         x="162" y="222" text-anchor="end">LR: 2e-5</text>
+
+  <!-- Right side annotation — frozen -->
+  <line x1="422" y1="350" x2="438" y2="350" stroke="#D1D5DB" stroke-width="1" stroke-dasharray="3 3"/>
+  <text class="annot" x="442" y="344" fill="#9CA3AF">Preserves general</text>
+  <text class="annot" x="442" y="358" fill="#9CA3AF">language features</text>
+
+  <!-- Right side annotation — trainable -->
+  <line x1="422" y1="212" x2="438" y2="212" stroke="#C4B5FD" stroke-width="1" stroke-dasharray="3 3"/>
+  <text class="annot" x="442" y="206" fill="#9CA3AF">Adapts to</text>
+  <text class="annot" x="442" y="220" fill="#9CA3AF">target domain</text>
+
+  <line x1="305" y1="158" x2="305" y2="144" stroke="#9CA3AF" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Classifier head -->
+  <rect x="190" y="98" width="230" height="44" rx="8" fill="#D1FAE5" stroke="#6EE7B7" stroke-width="1"/>
+  <text class="label-main" x="305" y="116" text-anchor="middle" dominant-baseline="central" fill="#065F46">Classifier head</text>
+  <text class="label-sub"  x="305" y="132" text-anchor="middle" dominant-baseline="central">Linear → GELU → Linear</text>
+
+  <!-- Right annotation — classifier -->
+  <line x1="422" y1="120" x2="438" y2="120" stroke="#6EE7B7" stroke-width="1" stroke-dasharray="3 3"/>
+  <text class="annot" x="442" y="114" fill="#9CA3AF">LR: 5e-5</text>
+  <text class="annot" x="442" y="128" fill="#9CA3AF">(higher for head)</text>
+
+  <line x1="305" y1="96" x2="305" y2="82" stroke="#9CA3AF" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Output -->
+  <rect x="190" y="26" width="230" height="54" rx="8" fill="#FEF3C7" stroke="#FCD34D" stroke-width="1"/>
+  <text class="label-main" x="305" y="46" text-anchor="middle" dominant-baseline="central" fill="#92400E">Sentiment output</text>
+  <text class="label-sub"  x="305" y="62" text-anchor="middle" dominant-baseline="central">Negative / Positive + confidence</text>
+
+</svg>
