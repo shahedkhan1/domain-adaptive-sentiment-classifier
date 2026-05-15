@@ -136,4 +136,4 @@ freeze_layers: int = 4  # freeze more = faster but less domain adaptation
 ## Author
 
 **Md Shahedul Islam Khan** — ML & AI Engineer, Research Assistant at the University of Newcastle.  
-[mdshahedulislamkhan.com](https://mdshahedulislamkhan.com) · [LinkedIn](https://linkedin.com/in/shahednpu) · [GitHub](https://github.com/shahedkhan1)
+[mdshahedulislamkhan.com](https://mdshahedulislamkhan.com) · [LinkedIn](https://linkedin.com/in/shahednpu)
